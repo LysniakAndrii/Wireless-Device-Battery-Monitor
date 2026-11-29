@@ -47,7 +47,7 @@ const fn p(vid: u16, pid: u16, name: &'static str, group: &'static str, cable: b
     Product { vid, pid, name, group, cable }
 }
 
-const PRODUCTS: [Product; 81] = [
+const PRODUCTS: [Product; 82] = [
     p(0x3554, 0xF5BC, "Dark Project ME5 Pro", "darkproject-me5", false),
     // Redragon M916 family (K1NG), also Machenike's L7 Air 4K: receiver and cable, the same 08 04
     // read tested on an M916-ULT by MouseBatteryIndicator
@@ -137,6 +137,9 @@ const PRODUCTS: [Product; 81] = [
     p(0x3554, 0xFB23, "DELUX mouse", "fb23", false),
     // Not confirmed on this id: reported with the same collections as the other HATOR receivers.
     p(0x379A, 0x3901, "HATOR Pulsar 3 Ultra", "pulsar3ultra", false),
+    // HATOR Pulsar 3 PRO Wireless receiver: the same FF02:0002 17/17 collection on interface 1 with
+    // FF03..FF05 beside it, from the device request of its owner.
+    p(0x379A, 0x3904, "HATOR Pulsar 3 PRO", "pulsar3pro", false),
     // MpandaMouse 4K (#856): read by the original C++ BatteryHub, as its reporter confirms there.
     p(0x3554, 0xF5AC, "MpandaMouse 4K", "f5ac", false),
     // Read by the original C++ BatteryHub 1.1.1 on these same frames: Lunacy One and the AJ179 V2
